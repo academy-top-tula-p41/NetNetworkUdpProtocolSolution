@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="NetNetworkUdpBrodcastApp/NetNetworkUdpBroadcastApp.csproj" />
+  <Project Path="NetNetworkUdpClientApp/NetNetworkUdpClientApp.csproj" />
+  <Project Path="NetNetworkUdpSocketApp/NetNetworkUdpSocketApp.csproj" />
+</Solution>

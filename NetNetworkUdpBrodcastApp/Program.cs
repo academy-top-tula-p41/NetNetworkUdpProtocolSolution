@@ -29,7 +29,7 @@ async Task SendMessageAsync()
 
         await sender.SendAsync(
             buffer,
-            new IPEndPoint(multiCastAddress, port));
+            new IPEndPoint(broadcastAddress, port));
     }
 }
 
